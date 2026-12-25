@@ -1,28 +1,28 @@
 class Skim < Formula
   desc "Smart code reader - streaming code transformation for AI agents"
   homepage "https://github.com/dean0x/skim"
-  version "3.14.0"
+  version "3.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/dean0x/skim/releases/download/v#{version}/skim-aarch64-apple-darwin.tar.gz"
-      sha256 "3e4fba30a6cb478220ab1f9a93309c6d955c4310b32bebd8247817e2e1ad6242"
+      sha256 "b6a4b1d49da02197a6873ec970d285fb269bf37226445e5001431e14e3a1379e"
     end
     on_intel do
       url "https://github.com/dean0x/skim/releases/download/v#{version}/skim-x86_64-apple-darwin.tar.gz"
-      sha256 "bbb4c28f73d4afc5e003055dca097d3019fad4e8ef16881c1be4d82da3136941"
+      sha256 "91381550d5b5e79200ef1706fa772aaffeba2715adc668b002eefe73e2cd35ee"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/dean0x/skim/releases/download/v#{version}/skim-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0ae6a1ca87342a34b7c66a7706eb1f5cbcc3cad6f4ccaf638b4386b79a7e65c8"
+      sha256 "e8606793748d18be1be62f0a862f6cec8185c76c1889d83064b8874adb9193b8"
     end
     on_arm do
       url "https://github.com/dean0x/skim/releases/download/v#{version}/skim-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4e367808b5ae40e035f41e361959bd1331b78a6a2ef32beaf59b7f47cd855052"
+      sha256 "6df23895de3136a83966297d15fe3c44e010208c11b156f38345d4c1e1da7ccb"
     end
   end
 
